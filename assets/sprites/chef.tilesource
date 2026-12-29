@@ -1,0 +1,11 @@
+image: "/assets/Restaurant_kitchen/PNG/chef_cooking.png"
+tile_width: 48
+tile_height: 48
+animations {
+  id: "stir"
+  start_tile: 1
+  end_tile: 12
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 7
+}
+extrude_borders: 1

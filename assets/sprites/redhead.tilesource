@@ -1,0 +1,10 @@
+image: "/assets/Restaurant_kitchen/PNG/Drinker1.png"
+tile_width: 40
+tile_height: 40
+animations {
+  id: "seated"
+  start_tile: 2
+  end_tile: 2
+  playback: PLAYBACK_NONE
+}
+extrude_borders: 1

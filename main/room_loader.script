@@ -1,0 +1,23 @@
+function init(self)
+	-- The proxy owner needs input focus to pass controls to the active room.
+	msg.post(".", "acquire_input_focus")
+	msg.post("#exterior", "load")
+end
+
+function on_message(self, message_id, message, sender)
+	if message_id == hash("proxy_loaded") then
+		-- The proxy that sent this message is ready to start its room.
+		self.current = sender
+		msg.post(sender, "init")
+		msg.post(sender, "enable")
+	elseif message_id == hash("change_room") and self.current then
+		-- The destination proxy is on this game object.
+		self.next_room = msg.url(nil, nil, message.room)
+		msg.post(self.current, "unload")
+		-- Ignore further door triggers while the rooms are switching.
+		self.current = nil
+	elseif message_id == hash("proxy_unloaded") then
+		-- Wait for the old room to unload before loading the next one.
+		msg.post(self.next_room, "load")
+	end
+end

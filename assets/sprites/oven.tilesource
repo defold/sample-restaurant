@@ -1,0 +1,11 @@
+image: "/assets/Restaurant_kitchen/PNG/Oven.png"
+tile_width: 80
+tile_height: 112
+animations {
+  id: "fire"
+  start_tile: 1
+  end_tile: 6
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 7
+}
+extrude_borders: 1

@@ -1,0 +1,22 @@
+image: "/assets/Restaurant_kitchen/PNG/Doors_windows.png"
+tile_width: 32
+tile_height: 32
+animations {
+  id: "kitchen"
+  playback: PLAYBACK_NONE
+  frames: 1
+  frames: 13
+  frames: 16
+  frames: 19
+  frames: 22
+}
+animations {
+  id: "exterior"
+  playback: PLAYBACK_NONE
+  frames: 75
+  frames: 87
+  frames: 90
+  frames: 93
+  frames: 96
+}
+extrude_borders: 1

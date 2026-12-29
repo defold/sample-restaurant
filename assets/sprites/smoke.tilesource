@@ -1,0 +1,11 @@
+image: "/assets/Restaurant_kitchen/PNG/Smoke.png"
+tile_width: 48
+tile_height: 48
+animations {
+  id: "smoke"
+  start_tile: 1
+  end_tile: 12
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+extrude_borders: 1

@@ -1,0 +1,208 @@
+image: "/assets/sprites/swordsman_lvl1.png"
+tile_width: 64
+tile_height: 64
+animations {
+  id: "idle_down"
+  start_tile: 1
+  end_tile: 20
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+animations {
+  id: "idle_left"
+  start_tile: 21
+  end_tile: 40
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+animations {
+  id: "idle_right"
+  start_tile: 41
+  end_tile: 60
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+animations {
+  id: "idle_up"
+  start_tile: 61
+  end_tile: 80
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+animations {
+  id: "walk_down"
+  start_tile: 81
+  end_tile: 86
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+animations {
+  id: "walk_left"
+  start_tile: 87
+  end_tile: 92
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+animations {
+  id: "walk_right"
+  start_tile: 93
+  end_tile: 98
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+animations {
+  id: "walk_up"
+  start_tile: 99
+  end_tile: 104
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+animations {
+  id: "run_down"
+  start_tile: 105
+  end_tile: 112
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+animations {
+  id: "run_left"
+  start_tile: 113
+  end_tile: 120
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+animations {
+  id: "run_right"
+  start_tile: 121
+  end_tile: 128
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+animations {
+  id: "run_up"
+  start_tile: 129
+  end_tile: 136
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+animations {
+  id: "attack_down"
+  start_tile: 137
+  end_tile: 148
+  fps: 10
+}
+animations {
+  id: "attack_left"
+  start_tile: 149
+  end_tile: 160
+  fps: 10
+}
+animations {
+  id: "attack_right"
+  start_tile: 161
+  end_tile: 172
+  fps: 10
+}
+animations {
+  id: "attack_up"
+  start_tile: 173
+  end_tile: 184
+  fps: 10
+}
+animations {
+  id: "walk_attack_down"
+  start_tile: 185
+  end_tile: 190
+  fps: 10
+}
+animations {
+  id: "walk_attack_left"
+  start_tile: 191
+  end_tile: 196
+  fps: 10
+}
+animations {
+  id: "walk_attack_right"
+  start_tile: 197
+  end_tile: 202
+  fps: 10
+}
+animations {
+  id: "walk_attack_up"
+  start_tile: 203
+  end_tile: 208
+  fps: 10
+}
+animations {
+  id: "run_attack_down"
+  start_tile: 209
+  end_tile: 216
+  fps: 10
+}
+animations {
+  id: "run_attack_left"
+  start_tile: 217
+  end_tile: 224
+  fps: 10
+}
+animations {
+  id: "run_attack_right"
+  start_tile: 225
+  end_tile: 232
+  fps: 10
+}
+animations {
+  id: "run_attack_up"
+  start_tile: 233
+  end_tile: 240
+  fps: 10
+}
+animations {
+  id: "hurt_down"
+  start_tile: 241
+  end_tile: 245
+  fps: 10
+}
+animations {
+  id: "hurt_left"
+  start_tile: 246
+  end_tile: 250
+  fps: 10
+}
+animations {
+  id: "hurt_right"
+  start_tile: 251
+  end_tile: 255
+  fps: 10
+}
+animations {
+  id: "hurt_up"
+  start_tile: 256
+  end_tile: 260
+  fps: 10
+}
+animations {
+  id: "death_down"
+  start_tile: 261
+  end_tile: 269
+  fps: 10
+}
+animations {
+  id: "death_left"
+  start_tile: 270
+  end_tile: 278
+  fps: 10
+}
+animations {
+  id: "death_right"
+  start_tile: 279
+  end_tile: 287
+  fps: 10
+}
+animations {
+  id: "death_up"
+  start_tile: 288
+  end_tile: 296
+  fps: 10
+}
+extrude_borders: 1

@@ -1,0 +1,11 @@
+image: "/assets/Restaurant_kitchen/PNG/Orc_working.png"
+tile_width: 48
+tile_height: 48
+animations {
+  id: "clean_plates"
+  start_tile: 1
+  end_tile: 18
+  playback: PLAYBACK_LOOP_FORWARD
+  fps: 10
+}
+extrude_borders: 1

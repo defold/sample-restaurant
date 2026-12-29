@@ -1,0 +1,35 @@
+function init(self)
+	self.under = false
+	self.vines = {}
+
+	-- Find the opaque vine and patio tiles once so we can swap them when the player walks below them to appear semi-transparent.
+	for y, row in pairs(tilemap.get_tiles("#map", "vines")) do
+		for x, tile in pairs(row) do
+			-- Tile IDs start at 1. Each row in exterior.png has 43 tiles.
+			local column = (tile - 1) % 43
+			if tile > 0 and tile <= 9 * 43 and column >= 20 and column <= 30 then
+				-- Keep the flips and rotations set in the tilemap editor.
+				local info = tilemap.get_tile_info("#map", "vines", x, y)
+				local flip = (info.h_flip and tilemap.H_FLIP or 0) + (info.v_flip and tilemap.V_FLIP or 0)
+				local transform = flip + (info.rotate_90 and tilemap.ROTATE_90 or 0)
+				table.insert(self.vines, { x = x, y = y, tile = tile, transform = transform })
+			end
+		end
+	end
+end
+
+function late_update(self)
+	-- Check the player's position after collision corrections.
+	local pos = go.get_position("/player")
+	local under = pos.y >= 90 and pos.x >= 54 and pos.x <= 218
+
+	-- Only change the tiles when the player enters or leaves the covered area.
+	if under == self.under then return end
+	self.under = under
+
+	-- The translucent tiles are placed 12 columns to the right in exterior.png.
+	local offset = under and 12 or 0
+	for _, cell in ipairs(self.vines) do
+		tilemap.set_tile("#map", "vines", cell.x, cell.y, cell.tile + offset, cell.transform)
+	end
+end

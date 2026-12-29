@@ -1,0 +1,23 @@
+-- The ID of the sprite animation used to open and close the door.
+go.property("animation", hash("kitchen"))
+
+-- Set this to the destination's collection proxy ID on the rooms game object.
+go.property("target_room", hash("kitchen"))
+
+function init(self)
+	sprite.play_flipbook("#sprite", self.animation)
+end
+
+function on_message(self, message_id, message, sender)
+	if message_id ~= hash("trigger_response") then return end
+
+	if sender.fragment == hash("proximity") then
+		-- Move the sprite cursor to open (1) on entry and closed (0) on exit.
+		local target = message.enter and 1 or 0
+		-- Keep the same speed if the player turns back while the door is moving.
+		local duration = math.abs(target - go.get("#sprite", "cursor")) * 0.5
+		go.animate("#sprite", "cursor", go.PLAYBACK_ONCE_FORWARD, target, go.EASING_LINEAR, duration)
+	elseif sender.fragment == hash("doorway") and message.enter then
+		msg.post("main:/rooms#room_loader", "change_room", { room = self.target_room })
+	end
+end

@@ -1,0 +1,22 @@
+name: "main"
+scale_along_z: 0
+embedded_instances {
+  id: "rooms"
+  data: "components {\n"
+  "  id: \"room_loader\"\n"
+  "  component: \"/main/room_loader.script\"\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"exterior\"\n"
+  "  type: \"collectionproxy\"\n"
+  "  data: \"collection: \\\"/main/exterior.collection\\\"\\n\"\n"
+  "  \"\"\n"
+  "}\n"
+  "embedded_components {\n"
+  "  id: \"kitchen\"\n"
+  "  type: \"collectionproxy\"\n"
+  "  data: \"collection: \\\"/main/kitchen.collection\\\"\\n\"\n"
+  "  \"\"\n"
+  "}\n"
+  ""
+}

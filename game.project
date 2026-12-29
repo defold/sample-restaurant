@@ -1,0 +1,36 @@
+[bootstrap]
+main_collection = /main/main.collectionc
+
+[script]
+shared_state = 1
+
+[display]
+width = 1152
+height = 864
+high_dpi = 1
+
+[graphics]
+default_texture_min_filter = nearest
+default_texture_mag_filter = nearest
+
+[sprite]
+subpixels = 0
+
+[render]
+clear_color_red = 0.184314
+clear_color_green = 0.160784
+clear_color_blue = 0.160784
+
+[android]
+input_method = HiddenInputField
+
+[physics]
+gravity_y = -1000.0
+scale = 0.01
+
+[html5]
+scale_mode = fit
+
+[project]
+title = Craftpix Restaurant
+

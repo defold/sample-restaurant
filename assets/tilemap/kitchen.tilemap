@@ -1,0 +1,2803 @@
+tile_set: "/assets/tilemap/kitchen.tilesource"
+layers {
+  id: "floor"
+  z: 0.0
+  cell {
+    x: 1
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 2
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 3
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 4
+    y: 1
+    tile: 236
+  }
+  cell {
+    x: 5
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 6
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 7
+    y: 1
+    tile: 235
+  }
+  cell {
+    x: 8
+    y: 1
+    tile: 240
+  }
+  cell {
+    x: 9
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 10
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 11
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 12
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 13
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 14
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 15
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 16
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 17
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 18
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 19
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 20
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 21
+    y: 1
+    tile: 234
+  }
+  cell {
+    x: 0
+    y: 2
+    tile: 171
+  }
+  cell {
+    x: 1
+    y: 2
+    tile: 240
+  }
+  cell {
+    x: 2
+    y: 2
+    tile: 236
+  }
+  cell {
+    x: 3
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 4
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 5
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 6
+    y: 2
+    tile: 236
+  }
+  cell {
+    x: 7
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 8
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 9
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 10
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 11
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 12
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 13
+    y: 2
+    tile: 236
+  }
+  cell {
+    x: 14
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 15
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 16
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 17
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 18
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 19
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 20
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 21
+    y: 2
+    tile: 234
+  }
+  cell {
+    x: 22
+    y: 2
+    tile: 173
+  }
+  cell {
+    x: 0
+    y: 3
+    tile: 171
+  }
+  cell {
+    x: 1
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 2
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 3
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 4
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 5
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 6
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 7
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 8
+    y: 3
+    tile: 241
+  }
+  cell {
+    x: 9
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 10
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 11
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 12
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 13
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 14
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 15
+    y: 3
+    tile: 240
+  }
+  cell {
+    x: 16
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 17
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 18
+    y: 3
+    tile: 240
+  }
+  cell {
+    x: 19
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 20
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 21
+    y: 3
+    tile: 234
+  }
+  cell {
+    x: 22
+    y: 3
+    tile: 173
+  }
+  cell {
+    x: 0
+    y: 4
+    tile: 171
+  }
+  cell {
+    x: 1
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 2
+    y: 4
+    tile: 238
+  }
+  cell {
+    x: 3
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 4
+    y: 4
+    tile: 235
+  }
+  cell {
+    x: 5
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 6
+    y: 4
+    tile: 236
+  }
+  cell {
+    x: 7
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 8
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 9
+    y: 4
+    tile: 236
+  }
+  cell {
+    x: 10
+    y: 4
+    tile: 238
+  }
+  cell {
+    x: 11
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 12
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 13
+    y: 4
+    tile: 242
+  }
+  cell {
+    x: 14
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 15
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 16
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 17
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 18
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 19
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 20
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 21
+    y: 4
+    tile: 234
+  }
+  cell {
+    x: 22
+    y: 4
+    tile: 173
+  }
+  cell {
+    x: 0
+    y: 5
+    tile: 171
+  }
+  cell {
+    x: 1
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 2
+    y: 5
+    tile: 235
+  }
+  cell {
+    x: 3
+    y: 5
+    tile: 240
+  }
+  cell {
+    x: 4
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 5
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 6
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 7
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 8
+    y: 5
+    tile: 238
+  }
+  cell {
+    x: 9
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 10
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 11
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 12
+    y: 5
+    tile: 240
+  }
+  cell {
+    x: 13
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 14
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 15
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 16
+    y: 5
+    tile: 235
+  }
+  cell {
+    x: 17
+    y: 5
+    tile: 238
+  }
+  cell {
+    x: 18
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 19
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 20
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 21
+    y: 5
+    tile: 234
+  }
+  cell {
+    x: 22
+    y: 5
+    tile: 173
+  }
+  cell {
+    x: 0
+    y: 6
+    tile: 171
+  }
+  cell {
+    x: 1
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 2
+    y: 6
+    tile: 240
+  }
+  cell {
+    x: 3
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 4
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 5
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 6
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 7
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 8
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 9
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 10
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 11
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 12
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 13
+    y: 6
+    tile: 236
+  }
+  cell {
+    x: 14
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 15
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 16
+    y: 6
+    tile: 242
+  }
+  cell {
+    x: 17
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 18
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 19
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 20
+    y: 6
+    tile: 238
+  }
+  cell {
+    x: 21
+    y: 6
+    tile: 234
+  }
+  cell {
+    x: 22
+    y: 6
+    tile: 173
+  }
+  cell {
+    x: 0
+    y: 7
+    tile: 171
+  }
+  cell {
+    x: 1
+    y: 7
+    tile: 234
+  }
+  cell {
+    x: 2
+    y: 7
+    tile: 234
+  }
+  cell {
+    x: 3
+    y: 7
+    tile: 234
+  }
+  cell {
+    x: 4
+    y: 7
+    tile: 254
+  }
+  cell {
+    x: 5
+    y: 7
+    tile: 255
+  }
+  cell {
+    x: 6
+    y: 7
+    tile: 255
+  }
+  cell {
+    x: 7
+    y: 7
+    tile: 255
+  }
+  cell {
+    x: 8
+    y: 7
+    tile: 255
+  }
+  cell {
+    x: 9
+    y: 7
+    tile: 255
+  }
+  cell {
+    x: 10
+    y: 7
+    tile: 255
+  }
+  cell {
+    x: 11
+    y: 7
+    tile: 255
+  }
+  cell {
+    x: 12
+    y: 7
+    tile: 255
+  }
+  cell {
+    x: 13
+    y: 7
+    tile: 255
+  }
+  cell {
+    x: 14
+    y: 7
+    tile: 256
+  }
+  cell {
+    x: 15
+    y: 7
+    tile: 234
+  }
+  cell {
+    x: 16
+    y: 7
+    tile: 234
+  }
+  cell {
+    x: 17
+    y: 7
+    tile: 240
+  }
+  cell {
+    x: 18
+    y: 7
+    tile: 234
+  }
+  cell {
+    x: 19
+    y: 7
+    tile: 234
+  }
+  cell {
+    x: 20
+    y: 7
+    tile: 234
+  }
+  cell {
+    x: 21
+    y: 7
+    tile: 234
+  }
+  cell {
+    x: 22
+    y: 7
+    tile: 173
+  }
+  cell {
+    x: 0
+    y: 8
+    tile: 171
+  }
+  cell {
+    x: 1
+    y: 8
+    tile: 234
+  }
+  cell {
+    x: 2
+    y: 8
+    tile: 234
+  }
+  cell {
+    x: 3
+    y: 8
+    tile: 234
+  }
+  cell {
+    x: 4
+    y: 8
+    tile: 252
+  }
+  cell {
+    x: 5
+    y: 8
+    tile: 252
+  }
+  cell {
+    x: 6
+    y: 8
+    tile: 252
+  }
+  cell {
+    x: 7
+    y: 8
+    tile: 252
+  }
+  cell {
+    x: 8
+    y: 8
+    tile: 252
+  }
+  cell {
+    x: 9
+    y: 8
+    tile: 252
+  }
+  cell {
+    x: 10
+    y: 8
+    tile: 252
+  }
+  cell {
+    x: 11
+    y: 8
+    tile: 252
+  }
+  cell {
+    x: 12
+    y: 8
+    tile: 252
+  }
+  cell {
+    x: 13
+    y: 8
+    tile: 252
+  }
+  cell {
+    x: 14
+    y: 8
+    tile: 250
+  }
+  cell {
+    x: 15
+    y: 8
+    tile: 238
+  }
+  cell {
+    x: 16
+    y: 8
+    tile: 241
+  }
+  cell {
+    x: 17
+    y: 8
+    tile: 234
+  }
+  cell {
+    x: 18
+    y: 8
+    tile: 239
+  }
+  cell {
+    x: 19
+    y: 8
+    tile: 234
+  }
+  cell {
+    x: 20
+    y: 8
+    tile: 234
+  }
+  cell {
+    x: 21
+    y: 8
+    tile: 234
+  }
+  cell {
+    x: 22
+    y: 8
+    tile: 173
+  }
+  cell {
+    x: 0
+    y: 9
+    tile: 171
+  }
+  cell {
+    x: 1
+    y: 9
+    tile: 234
+  }
+  cell {
+    x: 2
+    y: 9
+    tile: 234
+  }
+  cell {
+    x: 3
+    y: 9
+    tile: 234
+  }
+  cell {
+    x: 4
+    y: 9
+    tile: 252
+  }
+  cell {
+    x: 5
+    y: 9
+    tile: 252
+  }
+  cell {
+    x: 6
+    y: 9
+    tile: 252
+  }
+  cell {
+    x: 7
+    y: 9
+    tile: 252
+  }
+  cell {
+    x: 8
+    y: 9
+    tile: 252
+  }
+  cell {
+    x: 9
+    y: 9
+    tile: 252
+  }
+  cell {
+    x: 10
+    y: 9
+    tile: 252
+  }
+  cell {
+    x: 11
+    y: 9
+    tile: 252
+  }
+  cell {
+    x: 12
+    y: 9
+    tile: 252
+  }
+  cell {
+    x: 13
+    y: 9
+    tile: 252
+  }
+  cell {
+    x: 14
+    y: 9
+    tile: 249
+  }
+  cell {
+    x: 15
+    y: 9
+    tile: 234
+  }
+  cell {
+    x: 16
+    y: 9
+    tile: 234
+  }
+  cell {
+    x: 17
+    y: 9
+    tile: 234
+  }
+  cell {
+    x: 18
+    y: 9
+    tile: 234
+  }
+  cell {
+    x: 19
+    y: 9
+    tile: 234
+  }
+  cell {
+    x: 20
+    y: 9
+    tile: 234
+  }
+  cell {
+    x: 21
+    y: 9
+    tile: 234
+  }
+  cell {
+    x: 22
+    y: 9
+    tile: 173
+  }
+  cell {
+    x: 0
+    y: 10
+    tile: 171
+  }
+  cell {
+    x: 1
+    y: 10
+    tile: 162
+  }
+  cell {
+    x: 2
+    y: 10
+    tile: 43
+  }
+  cell {
+    x: 3
+    y: 10
+    tile: 190
+  }
+  cell {
+    x: 4
+    y: 10
+    tile: 105
+  }
+  cell {
+    x: 5
+    y: 10
+    tile: 68
+  }
+  cell {
+    x: 6
+    y: 10
+    tile: 64
+  }
+  cell {
+    x: 7
+    y: 10
+    tile: 65
+  }
+  cell {
+    x: 8
+    y: 10
+    tile: 105
+  }
+  cell {
+    x: 9
+    y: 10
+    tile: 67
+  }
+  cell {
+    x: 10
+    y: 10
+    tile: 69
+  }
+  cell {
+    x: 11
+    y: 10
+    tile: 64
+  }
+  cell {
+    x: 12
+    y: 10
+    tile: 65
+  }
+  cell {
+    x: 13
+    y: 10
+    tile: 69
+  }
+  cell {
+    x: 14
+    y: 10
+    tile: 67
+  }
+  cell {
+    x: 15
+    y: 10
+    tile: 105
+  }
+  cell {
+    x: 16
+    y: 10
+    tile: 234
+  }
+  cell {
+    x: 17
+    y: 10
+    tile: 234
+  }
+  cell {
+    x: 18
+    y: 10
+    tile: 105
+  }
+  cell {
+    x: 19
+    y: 10
+    tile: 191
+  }
+  cell {
+    x: 20
+    y: 10
+    tile: 43
+  }
+  cell {
+    x: 21
+    y: 10
+    tile: 163
+  }
+  cell {
+    x: 22
+    y: 10
+    tile: 173
+  }
+  cell {
+    x: 0
+    y: 11
+    tile: 171
+  }
+  cell {
+    x: 1
+    y: 11
+    tile: 136
+  }
+  cell {
+    x: 2
+    y: 11
+    tile: 17
+  }
+  cell {
+    x: 3
+    y: 11
+    tile: 164
+  }
+  cell {
+    x: 4
+    y: 11
+    tile: 79
+  }
+  cell {
+    x: 5
+    y: 11
+    tile: 42
+  }
+  cell {
+    x: 6
+    y: 11
+    tile: 38
+  }
+  cell {
+    x: 7
+    y: 11
+    tile: 39
+  }
+  cell {
+    x: 8
+    y: 11
+    tile: 79
+  }
+  cell {
+    x: 9
+    y: 11
+    tile: 41
+  }
+  cell {
+    x: 10
+    y: 11
+    tile: 43
+  }
+  cell {
+    x: 11
+    y: 11
+    tile: 38
+  }
+  cell {
+    x: 12
+    y: 11
+    tile: 39
+  }
+  cell {
+    x: 13
+    y: 11
+    tile: 43
+  }
+  cell {
+    x: 14
+    y: 11
+    tile: 41
+  }
+  cell {
+    x: 15
+    y: 11
+    tile: 79
+  }
+  cell {
+    x: 18
+    y: 11
+    tile: 79
+  }
+  cell {
+    x: 19
+    y: 11
+    tile: 165
+  }
+  cell {
+    x: 20
+    y: 11
+    tile: 17
+  }
+  cell {
+    x: 21
+    y: 11
+    tile: 137
+  }
+  cell {
+    x: 22
+    y: 11
+    tile: 173
+  }
+  cell {
+    x: 0
+    y: 12
+    tile: 145
+  }
+  cell {
+    x: 1
+    y: 12
+    tile: 146
+  }
+  cell {
+    x: 2
+    y: 12
+    tile: 196
+  }
+  cell {
+    x: 3
+    y: 12
+    tile: 138
+  }
+  cell {
+    x: 4
+    y: 12
+    tile: 53
+  }
+  cell {
+    x: 5
+    y: 12
+    tile: 16
+  }
+  cell {
+    x: 6
+    y: 12
+    tile: 12
+  }
+  cell {
+    x: 7
+    y: 12
+    tile: 13
+  }
+  cell {
+    x: 8
+    y: 12
+    tile: 53
+  }
+  cell {
+    x: 9
+    y: 12
+    tile: 15
+  }
+  cell {
+    x: 10
+    y: 12
+    tile: 17
+  }
+  cell {
+    x: 11
+    y: 12
+    tile: 12
+  }
+  cell {
+    x: 12
+    y: 12
+    tile: 13
+  }
+  cell {
+    x: 13
+    y: 12
+    tile: 17
+  }
+  cell {
+    x: 14
+    y: 12
+    tile: 15
+  }
+  cell {
+    x: 15
+    y: 12
+    tile: 53
+  }
+  cell {
+    x: 16
+    y: 12
+    tile: 53
+  }
+  cell {
+    x: 17
+    y: 12
+    tile: 53
+  }
+  cell {
+    x: 18
+    y: 12
+    tile: 53
+  }
+  cell {
+    x: 19
+    y: 12
+    tile: 139
+  }
+  cell {
+    x: 20
+    y: 12
+    tile: 195
+  }
+  cell {
+    x: 21
+    y: 12
+    tile: 146
+  }
+  cell {
+    x: 22
+    y: 12
+    tile: 147
+  }
+  cell {
+    x: 2
+    y: 13
+    tile: 145
+  }
+  cell {
+    x: 3
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 4
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 5
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 6
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 7
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 8
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 9
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 10
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 11
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 12
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 13
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 14
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 15
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 16
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 17
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 18
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 19
+    y: 13
+    tile: 146
+  }
+  cell {
+    x: 20
+    y: 13
+    tile: 147
+  }
+}
+layers {
+  id: "walls"
+  z: 0.12
+  cell {
+    x: 0
+    y: 0
+    tile: 197
+  }
+  cell {
+    x: 1
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 2
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 3
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 4
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 5
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 6
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 7
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 8
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 9
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 10
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 11
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 12
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 13
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 14
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 15
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 16
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 17
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 18
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 19
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 20
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 21
+    y: 0
+    tile: 198
+  }
+  cell {
+    x: 22
+    y: 0
+    tile: 199
+  }
+  cell {
+    x: 0
+    y: 1
+    tile: 171
+  }
+  cell {
+    x: 1
+    y: 1
+    tile: 81
+  }
+  cell {
+    x: 2
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 3
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 4
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 5
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 6
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 7
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 8
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 9
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 10
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 11
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 12
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 13
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 14
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 15
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 16
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 17
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 18
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 19
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 20
+    y: 1
+    tile: 1
+  }
+  cell {
+    x: 21
+    y: 1
+    tile: 82
+  }
+  cell {
+    x: 22
+    y: 1
+    tile: 173
+  }
+  cell {
+    x: 1
+    y: 2
+    tile: 28
+  }
+  cell {
+    x: 21
+    y: 2
+    tile: 26
+  }
+  cell {
+    x: 1
+    y: 3
+    tile: 28
+  }
+  cell {
+    x: 21
+    y: 3
+    tile: 26
+  }
+  cell {
+    x: 1
+    y: 4
+    tile: 28
+  }
+  cell {
+    x: 21
+    y: 4
+    tile: 26
+  }
+  cell {
+    x: 1
+    y: 5
+    tile: 28
+  }
+  cell {
+    x: 21
+    y: 5
+    tile: 26
+  }
+  cell {
+    x: 1
+    y: 6
+    tile: 28
+  }
+  cell {
+    x: 21
+    y: 6
+    tile: 26
+  }
+  cell {
+    x: 1
+    y: 7
+    tile: 28
+  }
+  cell {
+    x: 21
+    y: 7
+    tile: 26
+  }
+  cell {
+    x: 1
+    y: 8
+    tile: 28
+  }
+  cell {
+    x: 11
+    y: 8
+    tile: 422
+  }
+  cell {
+    x: 12
+    y: 8
+    tile: 423
+  }
+  cell {
+    x: 13
+    y: 8
+    tile: 424
+  }
+  cell {
+    x: 21
+    y: 8
+    tile: 26
+  }
+  cell {
+    x: 1
+    y: 9
+    tile: 188
+  }
+  cell {
+    x: 2
+    y: 9
+    tile: 69
+  }
+  cell {
+    x: 3
+    y: 9
+    tile: 84
+  }
+  cell {
+    x: 11
+    y: 9
+    tile: 396
+  }
+  cell {
+    x: 12
+    y: 9
+    tile: 397
+  }
+  cell {
+    x: 13
+    y: 9
+    tile: 398
+  }
+  cell {
+    x: 19
+    y: 9
+    tile: 85
+  }
+  cell {
+    x: 20
+    y: 9
+    tile: 69
+  }
+  cell {
+    x: 21
+    y: 9
+    tile: 189
+  }
+  cell {
+    x: 4
+    y: 10
+    tile: 890
+  }
+  cell {
+    x: 5
+    y: 10
+    tile: 891
+  }
+  cell {
+    x: 6
+    y: 10
+    tile: 892
+  }
+  cell {
+    x: 11
+    y: 10
+    tile: 370
+  }
+  cell {
+    x: 12
+    y: 10
+    tile: 371
+  }
+  cell {
+    x: 13
+    y: 10
+    tile: 372
+  }
+  cell {
+    x: 14
+    y: 10
+    tile: 895
+  }
+  cell {
+    x: 3
+    y: 11
+    tile: 875
+  }
+  cell {
+    x: 4
+    y: 11
+    tile: 864
+  }
+  cell {
+    x: 5
+    y: 11
+    tile: 865
+  }
+  cell {
+    x: 6
+    y: 11
+    tile: 866
+  }
+  cell {
+    x: 12
+    y: 11
+    tile: 345
+  }
+  cell {
+    x: 14
+    y: 11
+    tile: 869
+  }
+  cell {
+    x: 15
+    y: 11
+    tile: 927
+  }
+  cell {
+    x: 3
+    y: 12
+    tile: 849
+  }
+  cell {
+    x: 4
+    y: 12
+    tile: 838
+  }
+  cell {
+    x: 5
+    y: 12
+    tile: 839
+  }
+  cell {
+    x: 6
+    y: 12
+    tile: 840
+  }
+  cell {
+    x: 12
+    y: 12
+    tile: 319
+  }
+  cell {
+    x: 14
+    y: 12
+    tile: 843
+  }
+  cell {
+    x: 15
+    y: 12
+    tile: 901
+  }
+  cell {
+    x: 12
+    y: 13
+    tile: 293
+  }
+}
+layers {
+  id: "fixtures"
+  z: 0.25
+  cell {
+    x: 1
+    y: 7
+    tile: 558
+  }
+  cell {
+    x: 2
+    y: 7
+    tile: 559
+  }
+  cell {
+    x: 20
+    y: 7
+    tile: 546
+  }
+  cell {
+    x: 21
+    y: 7
+    tile: 547
+  }
+  cell {
+    x: 1
+    y: 8
+    tile: 532
+  }
+  cell {
+    x: 2
+    y: 8
+    tile: 533
+  }
+  cell {
+    x: 3
+    y: 8
+    tile: 534
+  }
+  cell {
+    x: 10
+    y: 8
+    tile: 1015
+  }
+  cell {
+    x: 11
+    y: 8
+    tile: 1016
+  }
+  cell {
+    x: 20
+    y: 8
+    tile: 520
+  }
+  cell {
+    x: 21
+    y: 8
+    tile: 521
+  }
+  cell {
+    x: 1
+    y: 9
+    tile: 506
+  }
+  cell {
+    x: 2
+    y: 9
+    tile: 507
+  }
+  cell {
+    x: 3
+    y: 9
+    tile: 508
+  }
+  cell {
+    x: 7
+    y: 9
+    tile: 816
+  }
+  cell {
+    x: 10
+    y: 9
+    tile: 989
+  }
+  cell {
+    x: 11
+    y: 9
+    tile: 990
+  }
+  cell {
+    x: 13
+    y: 9
+    tile: 884
+  }
+  cell {
+    x: 14
+    y: 9
+    tile: 885
+  }
+  cell {
+    x: 15
+    y: 9
+    tile: 886
+  }
+  cell {
+    x: 18
+    y: 9
+    tile: 476
+  }
+  cell {
+    x: 19
+    y: 9
+    tile: 477
+  }
+  cell {
+    x: 20
+    y: 9
+    tile: 494
+  }
+  cell {
+    x: 21
+    y: 9
+    tile: 495
+  }
+  cell {
+    x: 1
+    y: 10
+    tile: 480
+  }
+  cell {
+    x: 2
+    y: 10
+    tile: 481
+  }
+  cell {
+    x: 3
+    y: 10
+    tile: 482
+  }
+  cell {
+    x: 7
+    y: 10
+    tile: 790
+  }
+  cell {
+    x: 11
+    y: 10
+    tile: 791
+  }
+  cell {
+    x: 13
+    y: 10
+    tile: 858
+  }
+  cell {
+    x: 14
+    y: 10
+    tile: 859
+  }
+  cell {
+    x: 15
+    y: 10
+    tile: 860
+  }
+  cell {
+    x: 18
+    y: 10
+    tile: 450
+  }
+  cell {
+    x: 19
+    y: 10
+    tile: 451
+  }
+  cell {
+    x: 20
+    y: 10
+    tile: 468
+  }
+  cell {
+    x: 21
+    y: 10
+    tile: 469
+  }
+  cell {
+    x: 1
+    y: 11
+    tile: 454
+  }
+  cell {
+    x: 2
+    y: 11
+    tile: 455
+  }
+  cell {
+    x: 3
+    y: 11
+    tile: 456
+  }
+  cell {
+    x: 6
+    y: 11
+    tile: 763
+  }
+  cell {
+    x: 7
+    y: 11
+    tile: 764
+  }
+  cell {
+    x: 8
+    y: 11
+    tile: 821
+  }
+  cell {
+    x: 9
+    y: 11
+    tile: 821
+  }
+  cell {
+    x: 10
+    y: 11
+    tile: 821
+  }
+  cell {
+    x: 11
+    y: 11
+    tile: 765
+  }
+  cell {
+    x: 12
+    y: 11
+    tile: 766
+  }
+  cell {
+    x: 14
+    y: 11
+    tile: 833
+  }
+  cell {
+    x: 15
+    y: 11
+    tile: 834
+  }
+  cell {
+    x: 20
+    y: 11
+    tile: 442
+  }
+  cell {
+    x: 21
+    y: 11
+    tile: 443
+  }
+  cell {
+    x: 6
+    y: 12
+    tile: 793
+  }
+  cell {
+    x: 7
+    y: 12
+    tile: 794
+  }
+  cell {
+    x: 11
+    y: 12
+    tile: 796
+  }
+  cell {
+    x: 12
+    y: 12
+    tile: 797
+  }
+  cell {
+    x: 6
+    y: 13
+    tile: 767
+  }
+  cell {
+    x: 7
+    y: 13
+    tile: 768
+  }
+  cell {
+    x: 11
+    y: 13
+    tile: 770
+  }
+  cell {
+    x: 12
+    y: 13
+    tile: 771
+  }
+}
+layers {
+  id: "worktables"
+  z: 0.485
+  cell {
+    x: 12
+    y: 5
+    tile: 967
+  }
+  cell {
+    x: 15
+    y: 5
+    tile: 970
+  }
+  cell {
+    x: 3
+    y: 6
+    tile: 435
+  }
+  cell {
+    x: 4
+    y: 6
+    tile: 436
+  }
+  cell {
+    x: 5
+    y: 6
+    tile: 437
+  }
+  cell {
+    x: 6
+    y: 6
+    tile: 438
+  }
+  cell {
+    x: 7
+    y: 6
+    tile: 439
+  }
+  cell {
+    x: 8
+    y: 6
+    tile: 440
+  }
+  cell {
+    x: 9
+    y: 6
+    tile: 441
+  }
+  cell {
+    x: 12
+    y: 6
+    tile: 941
+  }
+  cell {
+    x: 13
+    y: 6
+    tile: 942
+  }
+  cell {
+    x: 14
+    y: 6
+    tile: 943
+  }
+  cell {
+    x: 15
+    y: 6
+    tile: 944
+  }
+  cell {
+    x: 17
+    y: 6
+    tile: 962
+  }
+  cell {
+    x: 18
+    y: 6
+    tile: 963
+  }
+  cell {
+    x: 19
+    y: 6
+    tile: 964
+  }
+  cell {
+    x: 3
+    y: 7
+    tile: 409
+  }
+  cell {
+    x: 4
+    y: 7
+    tile: 410
+  }
+  cell {
+    x: 5
+    y: 7
+    tile: 411
+  }
+  cell {
+    x: 6
+    y: 7
+    tile: 412
+  }
+  cell {
+    x: 7
+    y: 7
+    tile: 413
+  }
+  cell {
+    x: 8
+    y: 7
+    tile: 414
+  }
+  cell {
+    x: 9
+    y: 7
+    tile: 415
+  }
+  cell {
+    x: 12
+    y: 7
+    tile: 915
+  }
+  cell {
+    x: 13
+    y: 7
+    tile: 916
+  }
+  cell {
+    x: 14
+    y: 7
+    tile: 917
+  }
+  cell {
+    x: 15
+    y: 7
+    tile: 918
+  }
+  cell {
+    x: 17
+    y: 7
+    tile: 936
+  }
+  cell {
+    x: 18
+    y: 7
+    tile: 937
+  }
+  cell {
+    x: 19
+    y: 7
+    tile: 938
+  }
+  cell {
+    x: 3
+    y: 8
+    tile: 383
+  }
+  cell {
+    x: 4
+    y: 8
+    tile: 384
+  }
+  cell {
+    x: 18
+    y: 8
+    tile: 911
+  }
+  cell {
+    x: 3
+    y: 9
+    tile: 357
+  }
+  cell {
+    x: 4
+    y: 9
+    tile: 358
+  }
+  cell {
+    x: 3
+    y: 10
+    tile: 331
+  }
+  cell {
+    x: 4
+    y: 10
+    tile: 332
+  }
+  cell {
+    x: 12
+    y: 10
+    tile: 893
+  }
+  cell {
+    x: 13
+    y: 10
+    tile: 894
+  }
+  cell {
+    x: 3
+    y: 11
+    tile: 305
+  }
+  cell {
+    x: 4
+    y: 11
+    tile: 306
+  }
+  cell {
+    x: 12
+    y: 11
+    tile: 867
+  }
+  cell {
+    x: 13
+    y: 11
+    tile: 868
+  }
+  cell {
+    x: 12
+    y: 12
+    tile: 841
+  }
+  cell {
+    x: 13
+    y: 12
+    tile: 842
+  }
+}
+layers {
+  id: "produce"
+  z: 0.555
+  cell {
+    x: 4
+    y: 4
+    tile: 368
+  }
+  cell {
+    x: 5
+    y: 4
+    tile: 369
+  }
+  cell {
+    x: 6
+    y: 4
+    tile: 1020
+  }
+  cell {
+    x: 7
+    y: 4
+    tile: 328
+  }
+  cell {
+    x: 8
+    y: 4
+    tile: 329
+  }
+  cell {
+    x: 4
+    y: 5
+    tile: 342
+  }
+  cell {
+    x: 5
+    y: 5
+    tile: 343
+  }
+  cell {
+    x: 6
+    y: 5
+    tile: 994
+  }
+  cell {
+    x: 7
+    y: 5
+    tile: 302
+  }
+  cell {
+    x: 8
+    y: 5
+    tile: 303
+  }
+}
+layers {
+  id: "pantry"
+  z: 0.68
+  cell {
+    x: 2
+    y: 2
+    tile: 806
+  }
+  cell {
+    x: 3
+    y: 2
+    tile: 807
+  }
+  cell {
+    x: 4
+    y: 2
+    tile: 808
+  }
+  cell {
+    x: 6
+    y: 2
+    tile: 326
+  }
+  cell {
+    x: 7
+    y: 2
+    tile: 327
+  }
+  cell {
+    x: 17
+    y: 2
+    tile: 742
+  }
+  cell {
+    x: 18
+    y: 2
+    tile: 743
+  }
+  cell {
+    x: 19
+    y: 2
+    tile: 744
+  }
+  cell {
+    x: 20
+    y: 2
+    tile: 745
+  }
+  cell {
+    x: 2
+    y: 3
+    tile: 780
+  }
+  cell {
+    x: 3
+    y: 3
+    tile: 781
+  }
+  cell {
+    x: 4
+    y: 3
+    tile: 782
+  }
+  cell {
+    x: 6
+    y: 3
+    tile: 300
+  }
+  cell {
+    x: 7
+    y: 3
+    tile: 301
+  }
+  cell {
+    x: 17
+    y: 3
+    tile: 716
+  }
+  cell {
+    x: 18
+    y: 3
+    tile: 717
+  }
+  cell {
+    x: 19
+    y: 3
+    tile: 718
+  }
+  cell {
+    x: 20
+    y: 3
+    tile: 719
+  }
+  cell {
+    x: 3
+    y: 4
+    tile: 755
+  }
+  cell {
+    x: 4
+    y: 4
+    tile: 756
+  }
+  cell {
+    x: 18
+    y: 4
+    tile: 691
+  }
+  cell {
+    x: 19
+    y: 4
+    tile: 692
+  }
+  cell {
+    x: 20
+    y: 4
+    tile: 693
+  }
+}
+layers {
+  id: "serving_counter"
+  z: 0.7
+  cell {
+    x: 9
+    y: 1
+    tile: 736
+  }
+  cell {
+    x: 10
+    y: 1
+    tile: 737
+  }
+  cell {
+    x: 11
+    y: 1
+    tile: 738
+  }
+  cell {
+    x: 12
+    y: 1
+    tile: 739
+  }
+  cell {
+    x: 13
+    y: 1
+    tile: 740
+  }
+  cell {
+    x: 14
+    y: 1
+    tile: 741
+  }
+  cell {
+    x: 8
+    y: 2
+    tile: 709
+  }
+  cell {
+    x: 9
+    y: 2
+    tile: 710
+  }
+  cell {
+    x: 10
+    y: 2
+    tile: 711
+  }
+  cell {
+    x: 11
+    y: 2
+    tile: 712
+  }
+  cell {
+    x: 12
+    y: 2
+    tile: 713
+  }
+  cell {
+    x: 13
+    y: 2
+    tile: 714
+  }
+  cell {
+    x: 14
+    y: 2
+    tile: 715
+  }
+  cell {
+    x: 8
+    y: 3
+    tile: 683
+  }
+  cell {
+    x: 9
+    y: 3
+    tile: 684
+  }
+  cell {
+    x: 10
+    y: 3
+    tile: 685
+  }
+  cell {
+    x: 11
+    y: 3
+    tile: 686
+  }
+  cell {
+    x: 12
+    y: 3
+    tile: 687
+  }
+  cell {
+    x: 13
+    y: 3
+    tile: 688
+  }
+  cell {
+    x: 14
+    y: 3
+    tile: 689
+  }
+}
+layers {
+  id: "foreground"
+  z: 0.9
+  cell {
+    x: 1
+    y: 3
+    tile: 655
+  }
+  cell {
+    x: 21
+    y: 3
+    tile: 658
+  }
+  cell {
+    x: 1
+    y: 4
+    tile: 629
+  }
+  cell {
+    x: 2
+    y: 4
+    tile: 630
+  }
+  cell {
+    x: 20
+    y: 4
+    tile: 631
+  }
+  cell {
+    x: 21
+    y: 4
+    tile: 632
+  }
+  cell {
+    x: 1
+    y: 5
+    tile: 603
+  }
+  cell {
+    x: 20
+    y: 5
+    tile: 605
+  }
+  cell {
+    x: 21
+    y: 5
+    tile: 606
+  }
+  cell {
+    x: 1
+    y: 6
+    tile: 577
+  }
+  cell {
+    x: 2
+    y: 6
+    tile: 578
+  }
+  cell {
+    x: 20
+    y: 6
+    tile: 579
+  }
+  cell {
+    x: 21
+    y: 6
+    tile: 580
+  }
+}

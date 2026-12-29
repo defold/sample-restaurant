@@ -1,0 +1,13 @@
+CraftPix artwork
+
+The Restaurant Kitchen and Swordsman artwork, including the sprites,
+tiles and animations, is covered by the CraftPix license.
+
+CraftPix license
+https://craftpix.net/file-licenses/
+
+Restaurant Kitchen
+https://craftpix.net/freebies/free-fantasy-restaurant-kitchen-top-down-pixel-art-tileset/
+
+Swordsman
+https://craftpix.net/freebies/free-swordsman-1-3-level-pixel-top-down-sprite-character-pack/
